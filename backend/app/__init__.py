@@ -1,0 +1,1 @@
+"""KotharPulse FastAPI Backend Package."""

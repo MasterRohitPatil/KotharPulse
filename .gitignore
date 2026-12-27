@@ -1,0 +1,22 @@
+# Environment & secrets (NEVER commit)
+.env
+.env.local
+.env.*.local
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
